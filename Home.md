@@ -3,19 +3,23 @@ Welcome to the TMP wiki!
 
 ***
 <details>
- <summary>## Участники</summary>
- <ul>
-  <li>[Анненкова Дарья](https://github.com/DashaandKsu)</li>
-  <li>[Вожаков Михаил](https://github.com/VozhakovMA2005)</li>
-  <li>[Хомутов Матвей](https://github.com/matveykh192)</li>
-  <li>[Шипилов Максим](https://github.com/Rimashi)</li>
- </ul>
+<summary><h2>Участники</h2></summary>
+
+- [Анненкова Дарья](https://github.com/DashaandKsu)  
+- [Вожаков Михаил](https://github.com/VozhakovMA2005)  
+- [Хомутов Матвей](https://github.com/matveykh192)  
+- [Шипилов Максим](https://github.com/Rimashi)  
+
 </details>
+
 <details>
- <summary>## Документация</summary>
+ <summary><h2>Документация</h2></summary>
+
  Example of documentation
 </details>
+
 <details>
- <summary>## Ход работы</summary>
+ <summary><h2>Ход работы</h2></summary>
+
  Example of work process
 </details>
