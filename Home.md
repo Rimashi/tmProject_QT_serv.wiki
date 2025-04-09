@@ -15,7 +15,6 @@ Welcome to the TMP wiki!
  <summary><h1>Документация</h1></summary>
 
  <h2>Диаграмма классов</h2>
-![](https://github.com/Rimashi/tmProject_QT_serv/blob/main/photo_2025-03-04_16-19-30.jpg)
  -
 
  <h2>Диаграмма прецедентов использования</h2>
