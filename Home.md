@@ -18,7 +18,7 @@ Welcome to the TMP wiki!
  -
 
  <h2>Диаграмма прецедентов использования</h2>
-![](https://github.com/Rimashi/tmProject_QT_serv/blob/main/photo_2025-03-04_16-07-13.jpg)
+![диаграмма](https://github.com/Rimashi/tmProject_QT_serv/blob/main/photo_2025-03-04_16-19-30.jpg)
  -
 
  В начале работы неавторизованный пользователь (гость) может только зарегистрироваться или войти в систему. Для этого данные пользователя сравниваются с 
