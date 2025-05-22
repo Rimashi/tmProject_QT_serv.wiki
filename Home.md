@@ -22,7 +22,7 @@
 
 ### Стратегия тестирования
 
-[https://docs.google.com/spreadsheets/d/1t5Ng9EZZR9m1yaMxkDhWvt8lB9RLjGR6/edit?gid=736082070#gid=736082070]
+[Она находится здесь!](https://docs.google.com/spreadsheets/d/1t5Ng9EZZR9m1yaMxkDhWvt8lB9RLjGR6/edit?gid=736082070#gid=736082070)
 
 ### Ход работы
 10.04-17.04
