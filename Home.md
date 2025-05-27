@@ -12,9 +12,9 @@
 ### Структура репозитория
 ```text
 
-main (master)               dev
-│                          ├── feature/auth
-├── ● Ver.1.0              ├── feature/sessions
+main (master)               client
+│                          ├── auth
+├── ● Ver.1.0              ├── sessions
 └── ● Ver.1.1 (+auth)      ├── client (AutoClient)
        │                   ├── server (MyTcpServer)
        └───┬──────────────┴── tests
