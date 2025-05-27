@@ -9,6 +9,21 @@
 
 ## Документация
 
+```text
+### Структура репозитория
+
+main (master)               dev
+│                          ├── feature/auth
+├── ● Ver.1.0              ├── feature/sessions
+└── ● Ver.1.1 (+auth)      ├── client (AutoClient)
+       │                   ├── server (MyTcpServer)
+       └───┬──────────────┴── tests
+           │
+         docs
+           ├── README.md
+           └── API_Documentation.md
+```
+
 ### Диаграмма классов
 ![](https://github.com/Rimashi/tmProject_QT_serv/blob/main/photo_2025-03-04_16-19-30.jpg)
 - 
