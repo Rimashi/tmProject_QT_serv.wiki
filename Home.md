@@ -23,6 +23,19 @@ main (master)               dev
            ├── README.md
            └── API_Documentation.md
 ```
+### Логика работы с ветками
+#### Проект состоит из трёх основных компонентов:
+
+Клиент (AuthClient)
+
+Сервер (MyTcpServer)
+
+#### Документация
+
+Общий принцип:
+Вся документация хранится в ветке docs (README.md, API_Documentation.md).
+
+Основная ветка разработки — main.
 
 ### Диаграмма классов
 ![](https://github.com/Rimashi/tmProject_QT_serv/blob/main/photo_2025-03-04_16-19-30.jpg)
