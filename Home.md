@@ -38,7 +38,7 @@ main (master)               dev
 Основная ветка разработки — main.
 
 ### Диаграмма классов
-![](https://github.com/Rimashi/tmProject_QT_serv/blob/main/photo_2025-03-04_16-19-30.jpg)
+![](https://github.com/Rimashi/tmProject_QT_serv/blob/main/classes.jpg)
 - 
 
 ### Диаграмма прецедентов использования
