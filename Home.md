@@ -9,8 +9,8 @@
 
 ## Документация
 
-```text
 ### Структура репозитория
+```text
 
 main (master)               dev
 │                          ├── feature/auth
