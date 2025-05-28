@@ -13,20 +13,20 @@
 ```text
 
 tmProject_QT_serv/
-├── AuthClient/                      # Клиентская часть проекта
-│   ├── AuthClient.pro               # Qt-проект клиента
-│   ├── main.cpp                     # Главный файл клиента
-│   └── ...                          # Другие файлы клиента
-├── MyTcpServer/                     # Серверная часть проекта
-│   ├── MyTcpServer.pro              # Qt-проект сервера
-│   ├── main.cpp                     # Главный файл сервера
-│   ├── Dockerfile                   # Docker-инструкция для сервера
-│   └── ...                          # Другие файлы сервера
-├── README.md                        # Основной файл документации проекта
-├── classes.jpg                      # Изображение классов проекта
-├── photo_2025-03-04_16-07-13.jpg    # Фотография, связанная с проектом
-├── photo_2025-03-04_16-19-30.jpg    # Ещё одна фотография проекта
-└── usecase.jpg                      # Диаграмма вариантов использования
+├── AuthClient/                      
+│   ├── AuthClient.pro               
+│   ├── main.cpp                     
+│   └── ...                          
+├── MyTcpServer/                     
+│   ├── MyTcpServer.pro              
+│   ├── main.cpp                     
+│   ├── Dockerfile                   
+│   └── ...                          
+├── README.md                        
+├── classes.jpg                      
+├── photo_2025-03-04_16-07-13.jpg    
+├── photo_2025-03-04_16-19-30.jpg    
+└── usecase.jpg                      
 
 ```
 ### Логика работы с ветками
