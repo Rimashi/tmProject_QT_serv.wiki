@@ -36,16 +36,55 @@ tmProject_QT_serv/
 
 Сервер (MyTcpServer)
 
-#### Документация
-
 Общий принцип:
 Вся документация хранится в ветке docs (README.md, API_Documentation.md).
 
 Основная ветка разработки — main.
 
+## MyTcpServer
+
+**MyTcpServer** — это TCP-сервер, написанный на Qt и предназначенный для запуска в Docker-контейнере.
+
+### Сборка Docker-образа
+
+Перейдите в директорию `MyTcpServer`, где находится `Dockerfile`, и выполните команду:
+
+```bash
+docker build -t tmproject_qt .
+```
+
+Запустить сервер на хост-порту 44444 (внутри контейнера сервер слушает порт 55555):
+docker run -it --rm -p 44444:55555 tmproject_qt
+
+При запуске в терминале появится сообщение:
+Server started on port 55555
+
+Вы можете использовать Telnet или PuTTY для подключения к серверу:
+
+- Host / IP: localhost;
+
+- Port: 44444;
+
+- Protocol: Raw (если используете PuTTY).
+
+При успешном подключении в PowerShell появится:
+New client connected from "::ffff:..."
+
+Чтобы остановить сервер, нажмите Ctrl + C в PowerShell или закройте окно терминала.
+Если вы не использовали флаг --rm, удалите контейнер вручную:
+
+```bash
+
+docker ps       # найти ID контейнера
+docker stop <container_id>
+docker rm <container_id>
+```
+
 ### Диаграмма классов
 ![](https://github.com/Rimashi/tmProject_QT_serv/blob/main/classes.jpg)
-- 
+
+
+
 
 ### Диаграмма прецедентов использования
 
