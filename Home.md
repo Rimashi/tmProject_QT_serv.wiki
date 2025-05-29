@@ -11,7 +11,7 @@
 
 ### Структура репозитория
 ```text
-![](https://github.com/Rimashi/tmProject_QT_serv/blob/main/photo_2025-05-29_11-18-13.jpg)                 
+![](https://github.com/Rimashi/tmProject_QT_serv/blob/main/classes.jpg)                 
 
 ```
 ### Логика работы с ветками
