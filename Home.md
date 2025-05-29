@@ -11,22 +11,7 @@
 
 ### Структура репозитория
 ```text
-
-tmProject_QT_serv/
-├── AuthClient/                      
-│   ├── AuthClient.pro               
-│   ├── main.cpp                     
-│   └── ...                          
-├── MyTcpServer/                     
-│   ├── MyTcpServer.pro              
-│   ├── main.cpp                     
-│   ├── Dockerfile                   
-│   └── ...                          
-├── README.md                        
-├── classes.jpg                      
-├── photo_2025-03-04_16-07-13.jpg    
-├── photo_2025-03-04_16-19-30.jpg    
-└── usecase.jpg                      
+![image](https://github.com/user-attachments/assets/f7cc6a96-b411-42ad-a358-ef8d206807f8)                 
 
 ```
 ### Логика работы с ветками
