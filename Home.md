@@ -10,7 +10,7 @@
 ## Документация
 
 ### Структура репозитория
-![](https://github.com/Rimashi/tmProject_QT_serv/blob/main/photo_2025-05-29_11-18-13.jpg)                 
+![](https://github.com/Rimashi/tmProject_QT_serv/blob/main/photo_2025-06-05_11-41-24%20(2).jpg)                 
 
 ### Логика работы с ветками
 #### Проект состоит из трёх основных компонентов:
