@@ -82,7 +82,7 @@ docker rm <container_id>
 
 ### Стратегия тестирования
 
-[Она находится здесь!](https://docs.google.com/spreadsheets/d/1-moRhe2ReZcRlGaxPVeIcSj77eEWLBUn8avHeppt3aY/edit?usp=sharing)
+[Она находится здесь!](https://docs.google.com/spreadsheets/d/1T0PeoOh0aXOjp49-1MwyDhJ0NM4M6OLls8j0B1bUqkU/edit?usp=sharing)
 
 ### Ход работы
 10.04-17.04
